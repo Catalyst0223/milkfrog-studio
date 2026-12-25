@@ -1,5 +1,15 @@
 # MilkFrog Studio 1.0 · 奶蛙电影工坊
 
+## 想拍出自己的第一条奶蛙短片，先看这里
+
+[从点子到审片 · Gemini 与 Codex 怎么配合](skills/milkfrog-cinema/references/director-workflow.md) ｜ [两版坡道试片逐秒复盘](skills/milkfrog-cinema/references/ramp-review.md) ｜ [首轮自审十问](skills/milkfrog-cinema/references/first-cut.md)
+
+先和 Gemini 找到一个观众能看懂的误判，再把分镜、原角色和下面这句话交给 Codex。
+
+> 请用 $milkfrog-cinema，在我的分镜上完成一轮预演、回看和修正。先让观众在特效出现前看懂角色为什么这样做。用成片机位看清受力、反应和惯性，关掉烟和声音再看一次，修最影响笑点的两处后再交小样。保留我明确锁定的内容。
+
+**从 RC1 升级**　旧发布附件里的 Skill 保留原版。请从 [main](https://github.com/Catalyst0223/milkfrog-studio/tree/main/skills/milkfrog-cinema) 取整个 skills/milkfrog-cinema 目录，备份同名旧版再更新。无需重下大型工程。可让 Codex 复述 first-cut.md 的落地检查，确认读到了新文件。
+
 从角色练习开始，逐步拆解回收、纽约空战、海面冲刺和循环海报。当前为作者审阅版。文件准备和发布授权分别记录。
 
 **第一次打开**　下载 04-MilkFrog-Studio.zip 并完整解压。把仓库的 [START.cmd](START.cmd) 放在 Studio 文件夹旁。Windows 按 1 试渲，按 2 渲染 26 帧。macOS 在 Blender 5.3 中打开 Studio/Practice.blend，定位 F12 后按 F12 键。

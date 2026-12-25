@@ -1,5 +1,7 @@
 # 从第一帧到一条新片
 
+想先把故事和表演做对，读[双人编导与制作流程](skills/milkfrog-cinema/references/director-workflow.md)和[坡道案例](skills/milkfrog-cinema/references/ramp-review.md)。已确定拍什么，再用本页操作 Blender。
+
 第一次只需要 Blender 5.3、START.cmd 和 04-MilkFrog-Studio.zip。无需下载全部成片。建议在本地短路径工作，例如 D:\\MilkFrog。所有练习先另存副本。只打开你信任的文件，练习工程不要求开启脚本自动运行。
 
 ## 01　跑通最小示例
