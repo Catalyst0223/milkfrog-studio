@@ -1,0 +1,4 @@
+interface:
+  display_name: "奶蛙电影工坊"
+  short_description: "把荒诞角色拍进可信的三维世界，沿用奶蛙系列的表演、镜头与验收标准"
+  default_prompt: "请用 $milkfrog-cinema 按奶蛙系列的导演偏好完成本次 Blender 短片任务，保留已定稿内容并验证本轮交付。"
